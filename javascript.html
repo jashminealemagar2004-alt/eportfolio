@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jashmine Ale Magar | JavaScript - Bringing Pages to Life</title>
+  <meta name="description" content="Learn JavaScript - the programming language of the web. Interactive demos including counter, to-do list, and API calls." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+</head>
+<body>
+
+  <div id="nav-root"></div>
+
+  <!-- ===== JAVASCRIPT SECTION ===== -->
+  <section class="section has-video-bg" id="javascript" style="padding-top: calc(var(--nav-height) + 60px);">
+    <video class="section-video-bg" autoplay muted loop playsinline>
+      <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_105406_16f4600d-7a92-4292-b96e-b19156c7830a.mp4" type="video/mp4" />
+    </video>
+    <div class="section-video-overlay"></div>
+    <div class="section-bg-grid"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">05</span>
+        <span class="section-tag">Interactivity</span>
+        <h2 class="section-title">
+          <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="#F7DF1E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M9 8v8M15 8v4a2 2 0 0 1-2 2h-1"/></svg>
+          <span class="text-purple">JavaScript</span> — Bringing Pages to Life
+        </h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="js-intro">
+        <p>
+          <strong>JavaScript</strong> is the programming language of the web. It enables interactive 
+          features like dynamic content updates, form validation, animations, and much more. 
+          Try the interactive demos below!
+        </p>
+      </div>
+
+      <!-- What is JavaScript - Detailed -->
+      <div class="content-section">
+        <h3>What is JavaScript?</h3>
+        <p>
+          <strong>JavaScript</strong> was created by <strong>Brendan Eich</strong> in just 10 days in May 1995 
+          while working at Netscape. Originally called <em>"Mocha"</em> and later <em>"LiveScript"</em>, it was 
+          renamed to JavaScript for marketing reasons.
+        </p>
+        <p>
+          Today, JavaScript is one of the most widely used programming languages in the world. It runs in every 
+          web browser, on servers (via <span class="tech-tag">Node.js</span>), on mobile devices, and even on 
+          desktop applications. It's a <strong>high-level, dynamically typed, event-driven</strong> language with 
+          first-class functions and prototype-based inheritance.
+        </p>
+      </div>
+
+      <!-- Data Types & Variables -->
+      <div class="content-section">
+        <h3>Data Types & Variables</h3>
+        <p>JavaScript has several built-in data types:</p>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Numbers</h4>
+            <p>Integers and decimals: <code>42</code>, <code>3.14</code>. JavaScript uses a single <code>Number</code> type for all numeric values.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Strings</h4>
+            <p>Text enclosed in quotes: <code>"Hello"</code>, <code>'World'</code>, <code>`Template`</code> (template literals).</p>
+          </div>
+          <div class="feature-card">
+            <h4>Booleans</h4>
+            <p>Logical values: <code>true</code> or <code>false</code>. Used for conditionals and comparisons.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Arrays</h4>
+            <p>Ordered lists: <code>[1, 2, 3]</code>. Arrays can hold any mix of data types and have many built-in methods.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Objects</h4>
+            <p>Key-value pairs: <code>{ name: "Jashmine", age: 20 }</code>. The foundation of JavaScript data structures.</p>
+          </div>
+          <div class="feature-card">
+            <h4>null & undefined</h4>
+            <p><code>null</code> is an intentional empty value. <code>undefined</code> means a variable hasn't been assigned a value.</p>
+          </div>
+        </div>
+        <div class="content-divider"></div>
+        <h4>Declaring Variables</h4>
+        <p>
+          Use <code>let</code> for variables that change, <code>const</code> for values that don't (most common), 
+          and <code>var</code> (older, avoid in modern code). Example: 
+          <code>let count = 0;</code> or <code>const name = "Jashmine";</code>
+        </p>
+      </div>
+
+      <!-- Functions & Scope -->
+      <div class="content-section">
+        <h3>Functions & Scope</h3>
+        <p>
+          <strong>Functions</strong> are reusable blocks of code that perform specific tasks. They are first-class 
+          citizens in JavaScript, meaning they can be assigned to variables, passed as arguments, and returned 
+          from other functions.
+        </p>
+        <ul class="key-points">
+          <li><strong>Function Declaration:</strong> <code>function greet(name) { return "Hello " + name; }</code> — hoisted to the top of their scope.</li>
+          <li><strong>Arrow Functions:</strong> <code>const greet = (name) => `Hello ${name}`;</code> — concise syntax, introduced in ES6. Does not bind its own <code>this</code>.</li>
+          <li><strong>Scope:</strong> Variables declared with <code>let</code> or <code>const</code> are block-scoped (limited to <code>{}</code> braces). <code>var</code> is function-scoped.</li>
+          <li><strong>Closures:</strong> A function that remembers the variables from where it was created, even after the outer function has finished executing.</li>
+        </ul>
+      </div>
+
+      <!-- DOM Manipulation -->
+      <div class="content-section">
+        <h3>DOM Manipulation</h3>
+        <p>
+          The <strong>DOM</strong> (Document Object Model) is a programming interface for HTML documents. It 
+          represents the page as a tree of objects that JavaScript can access and modify. This is what makes 
+          web pages interactive.
+        </p>
+        <ul class="key-points">
+          <li><strong>Selecting Elements:</strong> <code>document.getElementById('id')</code>, <code>document.querySelector('.class')</code>, <code>document.querySelectorAll('div')</code>.</li>
+          <li><strong>Modifying Content:</strong> <code>element.textContent = 'New text'</code>, <code>element.innerHTML = '&lt;b&gt;HTML&lt;/b&gt;'</code>, <code>element.style.color = 'red'</code>.</li>
+          <li><strong>Creating Elements:</strong> <code>document.createElement('li')</code>, then <code>parent.appendChild(child)</code> to add it to the page.</li>
+          <li><strong>Event Handling:</strong> <code>element.addEventListener('click', () => { ... })</code> lets you respond to clicks, keypresses, form submissions, and more.</li>
+        </ul>
+      </div>
+
+      <!-- ES6+ Features -->
+      <div class="content-section">
+        <h3>ES6+ Modern JavaScript Features</h3>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Template Literals</h4>
+            <p>Strings with embedded expressions: <code>`Hello, ${name}!`</code> — no more string concatenation!</p>
+          </div>
+          <div class="feature-card">
+            <h4>Destructuring</h4>
+            <p>Extract values from arrays/objects: <code>const { name, age } = person;</code></p>
+          </div>
+          <div class="feature-card">
+            <h4>Spread Operator</h4>
+            <p>Expand arrays or objects: <code>const newArr = [...oldArr, 4];</code></p>
+          </div>
+          <div class="feature-card">
+            <h4>Modules</h4>
+            <p>Import/export code between files: <code>import { helper } from './utils.js';</code></p>
+          </div>
+          <div class="feature-card">
+            <h4>Promises & Async/Await</h4>
+            <p>Handle asynchronous operations cleanly: <code>await fetch(url);</code></p>
+          </div>
+          <div class="feature-card">
+            <h4>Optional Chaining</h4>
+            <p>Safely access nested properties: <code>user?.address?.city</code> — no more <code>Cannot read property of undefined</code> errors.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Async Programming -->
+      <div class="content-section">
+        <h3>Async Programming in JavaScript</h3>
+        <p>
+          JavaScript is <strong>single-threaded</strong> but can handle asynchronous operations efficiently 
+          using the <strong>event loop</strong>. This means it can perform tasks like fetching data from an 
+          API, reading files, or waiting for timers without blocking the main thread.
+        </p>
+        <ul class="key-points">
+          <li><strong>Callbacks:</strong> The original pattern — a function passed as an argument to be called later. Can lead to "callback hell".</li>
+          <li><strong>Promises:</strong> Represent a value that may be available now, later, or never. Use <code>.then()</code> and <code>.catch()</code> to handle results.</li>
+          <li><strong>Async/Await:</strong> Syntactic sugar over Promises. Write async code that looks synchronous: <code>const data = await fetch(url);</code></li>
+        </ul>
+        <p>Try the <strong>Fetch API Demo</strong> below to see async JavaScript in action!</p>
+      </div>
+
+      <!-- JS Demo 1: Counter -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">Interactive Counter</h3>
+          <span class="demo-badge">DOM Manipulation</span>
+        </div>
+        <p class="demo-desc">
+          A simple counter that demonstrates DOM manipulation, event handling, and state management in JavaScript.
+        </p>
+        <div class="demo-content text-center">
+          <div class="counter-demo">
+            <button class="btn btn-circle" onclick="decrement()">−</button>
+            <span class="counter-value" id="counterValue">0</span>
+            <button class="btn btn-circle" onclick="increment()">+</button>
+          </div>
+          <div class="counter-controls">
+            <button class="btn btn-sm" onclick="resetCounter()">Reset</button>
+            <button class="btn btn-sm" onclick="toggleStep()">
+              Step: <span id="stepSize">1</span>
+            </button>
+          </div>
+        </div>
+        <button class="btn btn-sm" onclick="toggleCode('js-counter-code')">View Code</button>
+        <pre class="demo-code" id="js-counter-code"><code>let count = 0;
+let step = 1;
+
+function increment() {
+  count += step;
+  updateDisplay();
+}
+
+function decrement() {
+  count -= step;
+  updateDisplay();
+}
+
+function resetCounter() {
+  count = 0;
+  updateDisplay();
+}</code></pre>
+      </div>
+
+      <!-- JS Demo 2: To-Do List -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">To-Do List App</h3>
+          <span class="demo-badge">CRUD</span>
+        </div>
+        <p class="demo-desc">
+          A mini to-do list showcasing array manipulation, DOM updates, and event delegation in JavaScript.
+        </p>
+        <div class="demo-content">
+          <div class="todo-demo">
+            <div class="todo-input-group">
+              <input type="text" id="todoInput" placeholder="Add a new task..." 
+                     onkeypress="if(event.key==='Enter') addTodo()" />
+              <button class="btn btn-sm" onclick="addTodo()">Add</button>
+            </div>
+            <ul class="todo-list" id="todoList">
+              <li class="todo-item completed">
+                <span class="todo-text">Learn HTML basics</span>
+                <button class="todo-delete" onclick="this.parentElement.remove()">✕</button>
+              </li>
+              <li class="todo-item">
+                <span class="todo-text">Master CSS styling</span>
+                <button class="todo-delete" onclick="this.parentElement.remove()">✕</button>
+              </li>
+              <li class="todo-item">
+                <span class="todo-text">Build this portfolio</span>
+                <button class="todo-delete" onclick="this.parentElement.remove()">✕</button>
+              </li>
+            </ul>
+            <div class="todo-stats">
+              <span id="todoCount">2</span> items remaining
+              <button class="btn btn-xs" onclick="clearCompleted()">Clear completed</button>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-sm" onclick="toggleCode('js-todo-code')">View Code</button>
+        <pre class="demo-code" id="js-todo-code"><code>function addTodo() {
+  const input = document.getElementById('todoInput');
+  if (input.value.trim() === '') return;
+  
+  const li = document.createElement('li');
+  li.className = 'todo-item';
+  li.innerHTML = \\`...\\`;
+  
+  document.getElementById('todoList').appendChild(li);
+  input.value = '';
+  updateTodoCount();
+}</code></pre>
+      </div>
+
+      <!-- JS Demo 3: API Demo -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">Fetch API Demo</h3>
+          <span class="demo-badge">Async/Await</span>
+        </div>
+        <p class="demo-desc">
+          JavaScript can fetch data from APIs asynchronously. Click below to load a random fact 
+          from a public API.
+        </p>
+        <div class="demo-content text-center">
+          <div class="api-demo">
+            <button class="btn" onclick="fetchApiData()">
+              <svg class="icon-svg" style="width:18px;height:18px;flex-shrink:0"><use href="#icon-refresh"/></svg>
+              Get Random Fact
+            </button>
+            <div class="api-result" id="apiResult">
+              Click the button to load a fact!
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-sm" onclick="toggleCode('js-api-code')">View Code</button>
+        <pre class="demo-code" id="js-api-code"><code>async function fetchApiData() {
+  try {
+    const res = await fetch('https://api.example.com/fact');
+    const data = await res.json();
+    document.getElementById('apiResult')
+      .textContent = data.fact;
+  } catch (error) {
+    console.error('Error:', error);
+  }
+}</code></pre>
+      </div>
+
+      <!-- JS Demo 4: Word Counter -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">Live Word & Character Counter</h3>
+          <span class="demo-badge">Real-time</span>
+        </div>
+        <p class="demo-desc">
+          This demo updates in real-time as you type, showing character count, word count, 
+          line count, and a visual progress bar. It uses <strong>event listeners</strong> and 
+          <strong>string manipulation</strong> — core JavaScript skills.
+        </p>
+        <div class="demo-content">
+          <div class="word-counter-demo">
+            <textarea class="word-counter-textarea" id="wordCounterInput" 
+              placeholder="Start typing to see live statistics..." 
+              oninput="updateWordCounter()" maxlength="500"></textarea>
+            <div class="word-counter-stats">
+              <div class="word-counter-stat">
+                <div class="word-counter-stat-value" id="charCount">0</div>
+                <div class="word-counter-stat-label">Characters</div>
+              </div>
+              <div class="word-counter-stat">
+                <div class="word-counter-stat-value" id="wordCount">0</div>
+                <div class="word-counter-stat-label">Words</div>
+              </div>
+              <div class="word-counter-stat">
+                <div class="word-counter-stat-value" id="lineCount">0</div>
+                <div class="word-counter-stat-label">Lines</div>
+              </div>
+              <div class="word-counter-stat">
+                <div class="word-counter-stat-value" id="sentenceCount">0</div>
+                <div class="word-counter-stat-label">Sentences</div>
+              </div>
+            </div>
+            <div class="word-counter-bar">
+              <div class="word-counter-bar-fill" id="charBar" style="width: 0%"></div>
+            </div>
+            <div class="word-counter-limit-text" id="charLimitText">0 / 500 characters</div>
+          </div>
+        </div>
+        <button class="btn btn-sm" onclick="toggleCode('js-wordcounter-code')">View Code</button>
+        <pre class="demo-code" id="js-wordcounter-code"><code>function updateWordCounter() {
+  const text = document.getElementById('wordCounterInput').value;
+
+  // Character count
+  const chars = text.length;
+
+  // Word count (split by whitespace, filter empty)
+  const words = text.trim() 
+    ? text.trim().split(/\\s+/).length : 0;
+
+  // Line count
+  const lines = text ? text.split('\\n').length : 0;
+
+  // Sentence count (split by . ! ?)
+  const sentences = text.trim()
+    ? text.trim().split(/[.!?]+/).filter(s => s.trim()).length 
+    : 0;
+
+  // Update DOM
+  document.getElementById('charCount').textContent = chars;
+  document.getElementById('wordCount').textContent = words;
+  document.getElementById('lineCount').textContent = lines;
+  document.getElementById('sentenceCount').textContent = sentences;
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

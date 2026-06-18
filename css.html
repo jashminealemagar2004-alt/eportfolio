@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jashmine Ale Magar | CSS - Making It Beautiful</title>
+  <meta name="description" content="Learn CSS - Cascading Style Sheets for styling web pages. Flexbox, Grid, animations, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+</head>
+<body>
+
+  <div id="nav-root"></div>
+
+  <!-- ===== CSS SECTION ===== -->
+  <section class="section has-video-bg" id="css" style="padding-top: calc(var(--nav-height) + 60px);">
+    <video class="section-video-bg" autoplay muted loop playsinline>
+      <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_105406_16f4600d-7a92-4292-b96e-b19156c7830a.mp4" type="video/mp4" />
+    </video>
+    <div class="section-video-overlay"></div>
+    <div class="section-bg-grid"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <span class="section-tag">Styling</span>
+        <h2 class="section-title">
+          <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="#1572B6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2l1.5 18L12 22l6.5-2L20 2H4z"/><path d="M7 7h10l-.3 3H9.5l.2 2.5L12 13.5l2.3-.8.2-1.7"/></svg>
+          <span class="text-purple">CSS</span> — Making It Beautiful
+        </h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="css-intro">
+        <p>
+          <strong>CSS</strong> (Cascading Style Sheets) controls the visual presentation of web pages. 
+          From layouts to animations, CSS brings designs to life. Here are key concepts demonstrated live.
+        </p>
+      </div>
+
+      <!-- What is CSS - Detailed -->
+      <div class="content-section">
+        <h3>What is CSS?</h3>
+        <p>
+          <strong>CSS</strong> stands for <strong>C</strong>ascading <strong>S</strong>tyle <strong>S</strong>heets. 
+          It was first proposed by <strong>Håkon Wium Lie</strong> in 1994 while working at CERN. CSS separates 
+          the <em>content</em> of a web page (written in HTML) from its <em>presentation</em> — colors, fonts, 
+          spacing, layouts, and animations.
+        </p>
+        <p>
+          The word <em>"cascading"</em> refers to the priority system that determines which styles apply when 
+          multiple rules target the same element. Styles cascade from general to specific, with inline styles 
+          taking the highest priority, followed by IDs, classes, and element selectors.
+        </p>
+      </div>
+
+      <!-- CSS Selectors -->
+      <div class="content-section">
+        <h3>CSS Selectors</h3>
+        <p>Selectors are patterns used to target HTML elements for styling. Here are the most important ones:</p>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Element Selector</h4>
+            <p><code>p { color: red; }</code> — selects all <code>&lt;p&gt;</code> elements on the page.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Class Selector</h4>
+            <p><code>.card { ... }</code> — targets all elements with <code>class="card"</code>. Classes are reusable.</p>
+          </div>
+          <div class="feature-card">
+            <h4>ID Selector</h4>
+            <p><code>#header { ... }</code> — targets a single element with <code>id="header"</code>. IDs must be unique.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Descendant Selector</h4>
+            <p><code>nav a { ... }</code> — selects all <code>&lt;a&gt;</code> elements inside a <code>&lt;nav&gt;</code>.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Pseudo-class</h4>
+            <p><code>a:hover { ... }</code> — applies styles when an element is in a specific state (hovered, focused, etc.).</p>
+          </div>
+          <div class="feature-card">
+            <h4>Attribute Selector</h4>
+            <p><code>[type="email"] { ... }</code> — targets elements with a specific attribute value.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Box Model -->
+      <div class="content-section">
+        <h3>The CSS Box Model</h3>
+        <p>
+          Every element in CSS is treated as a rectangular <strong>box</strong>. Understanding the box model is 
+          fundamental to controlling layouts and spacing. The box consists of four layers:
+        </p>
+        <ul class="key-points">
+          <li><strong>Content:</strong> The innermost area where text and images appear. Sized by <code>width</code> and <code>height</code>.</li>
+          <li><strong>Padding:</strong> The space between the content and the border. Adds internal breathing room. Controlled by <code>padding</code>.</li>
+          <li><strong>Border:</strong> A line surrounding the padding (or content, if no padding). Styled with <code>border</code> properties.</li>
+          <li><strong>Margin:</strong> The outermost space that separates the element from other elements. Controlled by <code>margin</code>.</li>
+        </ul>
+        <p>
+          By default, <code>width</code> and <code>height</code> only apply to the <strong>content</strong> area. 
+          The CSS property <code>box-sizing: border-box;</code> makes width/height include padding and border — 
+          which is almost always more intuitive and widely recommended.
+        </p>
+      </div>
+
+      <!-- Responsive Design -->
+      <div class="content-section">
+        <h3>Responsive Design Principles</h3>
+        <ul class="key-points">
+          <li><strong>Mobile-First Approach:</strong> Design for the smallest screen first, then add complexity for larger screens using <code>min-width</code> media queries.</li>
+          <li><strong>Media Queries:</strong> Use <code>@media (max-width: 768px) { ... }</code> to apply different styles at different screen widths.</li>
+          <li><strong>Flexible Layouts:</strong> Use relative units like <code>%</code>, <code>em</code>, <code>rem</code>, <code>vw</code>, and <code>vh</code> instead of fixed pixel values.</li>
+          <li><strong>Fluid Images:</strong> Set <code>max-width: 100%</code> on images so they scale down on smaller screens without overflowing.</li>
+          <li><strong>CSS Grid & Flexbox:</strong> These modern layout tools automatically adapt to available space, making responsive design much easier.</li>
+        </ul>
+      </div>
+
+      <!-- CSS Best Practices -->
+      <div class="content-section">
+        <h3>CSS Best Practices</h3>
+        <ul class="key-points">
+          <li><strong>Use CSS Variables:</strong> Define <code>:root { --primary: #6B5CFF; }</code> to keep your theme consistent and easy to update.</li>
+          <li><strong>Keep Specificity Low:</strong> Avoid deeply nested selectors. Favor classes over IDs for styling to prevent specificity conflicts.</li>
+          <li><strong>Organize with Sections:</strong> Group related styles with clear comments, as done throughout this portfolio.</li>
+          <li><strong>Use Shorthand Properties:</strong> Write <code>margin: 10px 20px</code> instead of <code>margin-top: 10px; margin-right: 20px; ...</code>.</li>
+          <li><strong>Consider Accessibility:</strong> Ensure sufficient color contrast, support <code>prefers-reduced-motion</code>, and never rely only on color to convey information.</li>
+        </ul>
+      </div>
+
+      <!-- CSS Demo 1: Flexbox -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">Flexbox Layout</h3>
+          <span class="demo-badge">Layout</span>
+        </div>
+        <p class="demo-desc">
+          Flexbox provides a one-dimensional layout method for arranging items in rows or columns. 
+          Items automatically wrap and align based on the container's properties.
+        </p>
+        <div class="demo-content">
+          <div class="flexbox-demo">
+            <div class="flex-item" style="background:#ffffff">1</div>
+            <div class="flex-item" style="background:#e8e8f0">2</div>
+            <div class="flex-item" style="background:#d0d0e0">3</div>
+            <div class="flex-item" style="background:#c0c0d8">4</div>
+            <div class="flex-item" style="background:#b0b0c8">5</div>
+            <div class="flex-item" style="background:#e0e0ee">6</div>
+          </div>
+        </div>
+        <div class="demo-controls">
+          <label>Justify Content:</label>
+          <select onchange="updateFlexbox(this.value)">
+            <option value="flex-start">flex-start</option>
+            <option value="center">center</option>
+            <option value="space-around">space-around</option>
+            <option value="space-between">space-between</option>
+            <option value="space-evenly">space-evenly</option>
+            <option value="flex-end">flex-end</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- CSS Demo 2: Grid -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">CSS Grid Layout</h3>
+          <span class="demo-badge">Grid</span>
+        </div>
+        <p class="demo-desc">
+          CSS Grid creates two-dimensional layouts with rows and columns. 
+          Perfect for complex page structures and responsive designs.
+        </p>
+        <div class="demo-content">
+          <div class="grid-demo">
+            <div class="grid-item grid-item-1">Header</div>
+            <div class="grid-item grid-item-2">Sidebar</div>
+            <div class="grid-item grid-item-3">Content</div>
+            <div class="grid-item grid-item-4">Footer</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CSS Demo 3: Animations -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">CSS Animations & Transitions</h3>
+          <span class="demo-badge">Animation</span>
+        </div>
+        <p class="demo-desc">
+          CSS can animate elements using <code>@keyframes</code> and transitions. 
+          Hover over the boxes below to see transitions in action.
+        </p>
+        <div class="demo-content">
+          <div class="animation-demo">
+            <div class="anim-box anim-box-1">Hover Me</div>
+            <div class="anim-box anim-box-2">Spin</div>
+            <div class="anim-box anim-box-3">Bounce</div>
+            <div class="anim-box anim-box-4">Pulse</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CSS Demo 4: Transforms & 3D Effects -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">CSS Transforms & 3D Effects</h3>
+          <span class="demo-badge">3D</span>
+        </div>
+        <p class="demo-desc">
+          The <code>transform</code> property lets you <strong>rotate</strong>, <strong>scale</strong>, 
+          <strong>skew</strong>, and <strong>translate</strong> elements. Combined with 
+          <code>perspective</code>, you can create stunning 3D effects. 
+          Hover over each card to see the transform in action!
+        </p>
+        <div class="demo-content">
+          <div class="transform-demo">
+            <div class="transform-card transform-card-1">
+              <span class="transform-icon">↻</span>
+              <span class="transform-label">Rotate</span>
+            </div>
+            <div class="transform-card transform-card-2">
+              <span class="transform-icon">⤡</span>
+              <span class="transform-label">Scale</span>
+            </div>
+            <div class="transform-card transform-card-3">
+              <span class="transform-icon">⤢</span>
+              <span class="transform-label">Skew</span>
+            </div>
+            <div class="transform-card transform-card-4">
+              <span class="transform-icon">↑</span>
+              <span class="transform-label">Translate</span>
+            </div>
+            <div class="transform-card-flip">
+              <div class="transform-card-flip-inner">
+                <div class="transform-card-flip-front">
+                  <span class="transform-icon">🔄</span>
+                  <span class="transform-label">Flip Me</span>
+                </div>
+                <div class="transform-card-flip-back">
+                  <strong>3D Flip!</strong>
+                  <p>Built with <code>rotateY(180deg)</code> and <code>perspective</code>.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-sm" onclick="toggleCode('css-transform-code')">View Code</button>
+        <pre class="demo-code" id="css-transform-code"><code>/* Rotate */
+.card:hover {
+  transform: rotate(15deg) scale(1.1);
+}
+
+/* Scale */
+.card:hover {
+  transform: scale(1.2);
+}
+
+/* Skew */
+.card:hover {
+  transform: skewX(-8deg) scale(1.05);
+}
+
+/* Translate (move) */
+.card:hover {
+  transform: translateY(-16px) scale(1.05);
+}
+
+/* 3D Flip Card */
+.flip-card {
+  perspective: 800px;
+}
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+.flip-card-front,
+.flip-card-back {
+  backface-visibility: hidden;
+}
+.flip-card-back {
+  transform: rotateY(180deg);
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

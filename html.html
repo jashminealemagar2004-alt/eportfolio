@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jashmine Ale Magar | HTML - Structure of the Web</title>
+  <meta name="description" content="Learn HTML - the standard markup language for creating web pages. Semantic elements, forms, tables, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+</head>
+<body>
+
+  <div id="nav-root"></div>
+
+  <!-- ===== HTML SECTION ===== -->
+  <section class="section section-alt has-video-bg" id="html" style="padding-top: calc(var(--nav-height) + 60px);">
+    <video class="section-video-bg" autoplay muted loop playsinline>
+      <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260328_105406_16f4600d-7a92-4292-b96e-b19156c7830a.mp4" type="video/mp4" />
+    </video>
+    <div class="section-video-overlay"></div>
+    <div class="section-bg-grid"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-number">02</span>
+        <span class="section-tag">Markup</span>
+        <h2 class="section-title">
+          <svg class="section-title-icon" viewBox="0 0 24 24" fill="none" stroke="#E44D26" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2l1.5 18L12 22l6.5-2L20 2H4z"/><path d="M7 7h10l-.5 5.5L12 14l-4.5-1.5L7 10"/></svg>
+          <span class="text-purple">HTML</span> — Structure of the Web
+        </h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="html-intro">
+        <p>
+          <strong>HTML</strong> (HyperText Markup Language) is the standard language for creating web pages. 
+          It provides the <strong>structure</strong> and <strong>semantics</strong> that browsers use to render content. 
+          Below are examples demonstrating key HTML concepts.
+        </p>
+      </div>
+
+      <!-- What is HTML - Detailed -->
+      <div class="content-section">
+        <h3>What is HTML?</h3>
+        <p>
+          <strong>HTML</strong> stands for <strong>H</strong>yper<strong>T</strong>ext <strong>M</strong>arkup <strong>L</strong>anguage. 
+          It was first developed by <strong>Tim Berners-Lee</strong> in 1991 and has evolved through multiple versions — 
+          from HTML 2.0 to the modern <strong>HTML5</strong> standard released in 2014.
+        </p>
+        <p>
+          Unlike programming languages (like JavaScript or Python), HTML is a <em>markup language</em> — it uses 
+          <strong>tags</strong> to annotate text, images, and other content so browsers know how to display them. 
+          Every website you visit is built on HTML as its foundation.
+        </p>
+      </div>
+
+      <!-- HTML Document Structure -->
+      <div class="content-section">
+        <h3>Basic HTML Document Structure</h3>
+        <p>Every HTML page follows a standard skeleton. Here's what each part does:</p>
+        <ul class="key-points">
+          <li><strong>&lt;!DOCTYPE html&gt;:</strong> Declares the document type and HTML version (HTML5). Must be the very first line.</li>
+          <li><strong>&lt;html&gt;:</strong> The root element that wraps all page content. The <code>lang</code> attribute specifies the language.</li>
+          <li><strong>&lt;head&gt;:</strong> Contains meta-information about the page — title, character encoding, stylesheets, SEO metadata, and viewport settings.</li>
+          <li><strong>&lt;body&gt;:</strong> Contains all visible content — headings, paragraphs, images, links, forms, and everything users see.</li>
+        </ul>
+      </div>
+
+      <!-- Common HTML Elements -->
+      <div class="content-section">
+        <h3>Common HTML Elements</h3>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h4>Headings</h4>
+            <p><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> define headings. <code>&lt;h1&gt;</code> is the most important, <code>&lt;h6&gt;</code> the least. Search engines use these to understand page structure.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Paragraphs & Text</h4>
+            <p><code>&lt;p&gt;</code> for paragraphs, <code>&lt;strong&gt;</code> for bold, <code>&lt;em&gt;</code> for italics, <code>&lt;br&gt;</code> for line breaks, and <code>&lt;hr&gt;</code> for horizontal rules.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Links & Images</h4>
+            <p><code>&lt;a href="url"&gt;</code> creates hyperlinks. <code>&lt;img src="url" alt="desc"&gt;</code> embeds images. The <code>alt</code> attribute is crucial for accessibility.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Lists</h4>
+            <p><code>&lt;ul&gt;</code> for unordered (bulleted) lists, <code>&lt;ol&gt;</code> for ordered (numbered) lists, and <code>&lt;dl&gt;</code> for description lists.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Div & Span</h4>
+            <p><code>&lt;div&gt;</code> is a block-level container for grouping elements. <code>&lt;span&gt;</code> is an inline container for styling small text sections.</p>
+          </div>
+          <div class="feature-card">
+            <h4>Semantic Tags</h4>
+            <p><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;aside&gt;</code>, and <code>&lt;footer&gt;</code> describe content meaning.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- HTML5 Features -->
+      <div class="content-section">
+        <h3>HTML5 New Features</h3>
+        <p>HTML5 introduced powerful new capabilities that changed how we build the web:</p>
+        <ul class="key-points">
+          <li><strong>Semantic Elements:</strong> Tags like <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;nav&gt;</code>, and <code>&lt;footer&gt;</code> make pages more meaningful and accessible.</li>
+          <li><strong>Native Multimedia:</strong> The <code>&lt;video&gt;</code> and <code>&lt;audio&gt;</code> tags allow embedding media without third-party plugins like Flash.</li>
+          <li><strong>Canvas & SVG:</strong> Draw graphics and animations directly in the browser using <code>&lt;canvas&gt;</code> or scalable vector graphics with <code>&lt;svg&gt;</code>.</li>
+          <li><strong>Form Enhancements:</strong> New input types like <code>email</code>, <code>date</code>, <code>range</code>, <code>color</code>, and built-in form validation without JavaScript.</li>
+          <li><strong>Local Storage:</strong> Store data in the browser using <code>localStorage</code> and <code>sessionStorage</code> for offline capabilities.</li>
+          <li><strong>Responsive Images:</strong> The <code>&lt;picture&gt;</code> element and <code>srcset</code> attribute let you serve different images for different screen sizes.</li>
+        </ul>
+      </div>
+
+      <!-- Best Practices -->
+      <div class="content-section">
+        <h3>HTML Best Practices</h3>
+        <ul class="key-points">
+          <li><strong>Use Semantic Tags:</strong> Choose <code>&lt;nav&gt;</code> over <code>&lt;div class="nav"&gt;</code>. Semantic HTML improves SEO and accessibility.</li>
+          <li><strong>Always Include Alt Text:</strong> Every <code>&lt;img&gt;</code> needs a descriptive <code>alt</code> attribute for screen readers and broken images.</li>
+          <li><strong>One &lt;h1&gt; Per Page:</strong> Use only one <code>&lt;h1&gt;</code> tag (the page title) and structure headings hierarchically.</li>
+          <li><strong>Validate Your Code:</strong> Use the <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer" style="color: var(--purple-light); text-decoration: underline;">W3C Validator</a> to check for errors.</li>
+          <li><strong>Keep It Clean:</strong> Indent properly, close all tags, and separate structure (HTML) from styling (CSS) and behavior (JavaScript).</li>
+        </ul>
+      </div>
+
+      <!-- HTML Example 1: Semantic Elements -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">Semantic HTML Elements</h3>
+          <span class="demo-badge">Semantics</span>
+        </div>
+        <p class="demo-desc">
+          Semantic tags like <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, 
+          and <code>&lt;footer&gt;</code> describe the meaning of content, improving accessibility and SEO.
+        </p>
+        <div class="demo-content">
+          <article class="semantic-demo">
+            <header class="semantic-header">
+              <h4>Blog Post Title</h4>
+              <p>Published on <time datetime="2026-05-21">May 21, 2026</time></p>
+            </header>
+            <main class="semantic-body">
+              <p>This is an <strong>article</strong> element inside a <code>&lt;main&gt;</code> tag. 
+              The header uses <code>&lt;header&gt;</code>, the date uses <code>&lt;time&gt;</code>, 
+              and this is wrapped in semantic tags for better structure.</p>
+            </main>
+            <footer class="semantic-footer">
+              <p>Tags: <span class="tag">HTML</span> <span class="tag">Semantics</span></p>
+            </footer>
+          </article>
+        </div>
+        <button class="btn btn-sm" onclick="toggleCode('html-semantic-code')">View Code</button>
+        <pre class="demo-code" id="html-semantic-code"><code>&lt;article&gt;
+  &lt;header&gt;
+    &lt;h4&gt;Blog Post Title&lt;/h4&gt;
+    &lt;p&gt;Published on &lt;time&gt;May 21, 2026&lt;/time&gt;&lt;/p&gt;
+  &lt;/header&gt;
+  &lt;main&gt;
+    &lt;p&gt;Content inside semantic tags...&lt;/p&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;
+    &lt;p&gt;Tags: HTML, Semantics&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/article&gt;</code></pre>
+      </div>
+
+      <!-- HTML Example 2: Forms -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">HTML Forms & Inputs</h3>
+          <span class="demo-badge">Forms</span>
+        </div>
+        <p class="demo-desc">
+          Forms collect user input. HTML offers various input types like text, email, password, 
+          range, and more — each with built-in validation.
+        </p>
+        <div class="demo-content">
+          <form class="form-demo" onsubmit="return handleFormSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="demo-name">Name</label>
+                <input type="text" id="demo-name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="demo-email">Email</label>
+                <input type="email" id="demo-email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="demo-message">Message</label>
+              <textarea id="demo-message" rows="3" placeholder="Your message..."></textarea>
+            </div>
+            <div class="form-group range-group">
+              <label>Skill Level: <span id="rangeValue">5</span></label>
+              <input type="range" min="1" max="10" value="5" oninput="document.getElementById('rangeValue').textContent=this.value" />
+            </div>
+            <button type="submit" class="btn">Submit Form</button>
+            <p id="formFeedback" class="form-feedback"></p>
+          </form>
+        </div>
+        <button class="btn btn-sm" onclick="toggleCode('html-form-code')">View Code</button>
+        <pre class="demo-code" id="html-form-code"><code>&lt;form&gt;
+  &lt;input type="text" placeholder="Your name" required /&gt;
+  &lt;input type="email" placeholder="your@email.com" required /&gt;
+  &lt;textarea rows="3"&gt;&lt;/textarea&gt;
+  &lt;input type="range" min="1" max="10" /&gt;
+  &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+      </div>
+
+      <!-- HTML Example 3: Tables -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">HTML Tables</h3>
+          <span class="demo-badge">Tables</span>
+        </div>
+        <p class="demo-desc">
+          Tables organize data in rows and columns using <code>&lt;table&gt;</code>, 
+          <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, and <code>&lt;th&gt;</code> tags.
+        </p>
+        <div class="demo-content">
+          <table class="table-demo">
+            <thead>
+              <tr>
+                <th>Language</th>
+                <th>Purpose</th>
+                <th>Level</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>HTML</td><td>Structure</td><td>Advanced</td></tr>
+              <tr><td>CSS</td><td>Styling</td><td>Intermediate</td></tr>
+              <tr><td>JavaScript</td><td>Interactivity</td><td>Intermediate</td></tr>
+              <tr><td>Bootstrap</td><td>Framework</td><td>Intermediate</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- HTML Demo 4: Lists & Text Formatting -->
+      <div class="demo-block">
+        <div class="demo-header">
+          <h3 class="demo-title">HTML Lists & Text Formatting</h3>
+          <span class="demo-badge">Typography</span>
+        </div>
+        <p class="demo-desc">
+          HTML provides various elements for organizing text — lists for grouping items, 
+          and formatting tags for semantic meaning like <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code>, 
+          <code>&lt;blockquote&gt;</code>, <code>&lt;code&gt;</code>, and more.
+        </p>
+        <div class="demo-content">
+          <div class="html-lists-demo">
+            <div class="html-list-col">
+              <h4>Unordered List</h4>
+              <ul>
+                <li>Frontend Development</li>
+                <li>Backend Development</li>
+                <li>Database Management</li>
+                <li>DevOps & Deployment</li>
+              </ul>
+            </div>
+            <div class="html-list-col">
+              <h4>Ordered List</h4>
+              <ol type="A">
+                <li>Plan the project</li>
+                <li>Design the UI/UX</li>
+                <li>Write the code</li>
+                <li>Test & Deploy</li>
+              </ol>
+            </div>
+            <div class="html-list-col">
+              <h4>Description List</h4>
+              <dl style="color: var(--text-gray); font-size: 0.85rem; line-height: 1.8;">
+                <dt style="color: var(--purple-light); font-weight: 600;">HTML</dt>
+                <dd>Structure of web pages</dd>
+                <dt style="color: var(--purple-light); font-weight: 600;">CSS</dt>
+                <dd>Visual presentation</dd>
+              </dl>
+            </div>
+          </div>
+          <div class="html-text-demo">
+            <p>This text has <strong>bold</strong>, <em>italic</em>, <mark>highlighted</mark>, and <u>underlined</u> words.</p>
+            <p>Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save — the <code>&lt;kbd&gt;</code> tag shows keyboard input.</p>
+            <p>The <abbr title="HyperText Markup Language">HTML</abbr> standard is maintained by the <abbr title="World Wide Web Consortium">W3C</abbr>.</p>
+            <blockquote>
+              "The best way to predict the future is to create it."
+              <cite>— Peter Drucker</cite>
+            </blockquote>
+            <pre><code>&lt;!-- This is a code block using &lt;pre&gt; and &lt;code&gt; --&gt;
+&lt;div class="container"&gt;
+  &lt;h1&gt;Hello, World!&lt;/h1&gt;
+&lt;/div&gt;</code></pre>
+          </div>
+        </div>
+        <button class="btn btn-sm" onclick="toggleCode('html-lists-code')">View Code</button>
+        <pre class="demo-code" id="html-lists-code"><code>&lt;!-- Unordered List --&gt;
+&lt;ul&gt;
+  &lt;li&gt;Frontend Development&lt;/li&gt;
+  &lt;li&gt;Backend Development&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Ordered List --&gt;
+&lt;ol type="A"&gt;
+  &lt;li&gt;Plan the project&lt;/li&gt;
+  &lt;li&gt;Design the UI/UX&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;!-- Text Formatting --&gt;
+&lt;strong&gt;Bold&lt;/strong&gt;
+&lt;em&gt;Italic&lt;/em&gt;
+&lt;mark&gt;Highlighted&lt;/mark&gt;
+&lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;S&lt;/kbd&gt;
+&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;
+
+&lt;blockquote&gt;
+  "Quote text here"
+  &lt;cite&gt;— Author&lt;/cite&gt;
+&lt;/blockquote&gt;
+
+&lt;pre&gt;&lt;code&gt;// Code block&lt;/code&gt;&lt;/pre&gt;</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
